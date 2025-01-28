@@ -1,0 +1,184 @@
+/* Full Page Background */
+body {
+  background: linear-gradient(135deg, #1d976c, #93f9b9); /* Gradient background */
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Arial', sans-serif;
+  color: #333;
+}
+
+/* Calculator Container */
+.calculator {
+  background-color: rgba(255, 255, 255, 0.98);
+  width: 420px;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* Input and Output fields */
+.input, .output {
+  font-size: 28px;
+  text-align: right;
+  height: 60px;
+  width: 100%;
+  padding: 10px 15px;
+  background-color: #f8f9fa; /* Light gray background for input/output */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+  box-shadow: inset 0px 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* Output field specific styling */
+.output {
+  font-size: 32px;
+  color: #4caf50; /* Green output for distinction */
+  height: 70px;
+  font-weight: bold;
+}
+
+/* Buttons container */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 equally spaced columns */
+  gap: 14px; /* Space between buttons */
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+/* Scientific Button Row */
+.scientific-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 equally spaced columns */
+  gap: 14px; /* Space between buttons */
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+/* Common Button styles */
+button {
+  font-size: 18px;
+  padding: 15px;
+  background-color: #eeeeee; /* Light background for buttons */
+  color: #333;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  text-transform: lowercase; /* Make button labels lowercase */
+}
+
+button:hover {
+  background-color: #dddddd;
+  transform: translateY(-2px);
+}
+
+button:active {
+  background-color: #cccccc;
+  transform: scale(0.98);
+}
+
+/* Scientific Buttons */
+button.sin, button.cos, button.tan, button.log, button.pi, button.sqrt {
+  background-color: #6a5acd; /* Blue-violet color */
+  color: white;
+}
+
+button.sin:hover, button.cos:hover, button.tan:hover, button.log:hover, button.pi:hover, button.sqrt:hover {
+  background-color: #5a4ac7;
+}
+
+/* Special Buttons (Clear and Equal) */
+button.clear, button.equal {
+  font-size: 20px;
+  height: 60px;
+  color: white;
+}
+
+/* Clear Button (Left) */
+button.clear {
+  background-color: #e74c3c;
+  grid-column: 1 / 2; /* Positioned on the left */
+}
+
+button.clear:hover {
+  background-color: #c0392b;
+}
+
+/* Equal Button (Right) */
+button.equal {
+  background-color: #4caf50;
+  grid-column: 4 / 5; /* Positioned on the right */
+}
+
+button.equal:hover {
+  background-color: #388e3c;
+}
+
+/* Ensure spacing between rows */
+.scientific-buttons + .buttons {
+  margin-top: 10px;
+}
+
+/* Bottom Button Row (C and =) */
+.bottom-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 equally spaced columns */
+  gap: 14px; /* Space between buttons */
+  width: 100%;
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+  .calculator {
+    width: 95%;
+  }
+
+  .buttons {
+    gap: 10px;
+  }
+
+  .scientific-buttons {
+    gap: 10px;
+  }
+
+  button {
+    padding: 12px;
+    font-size: 16px;
+  }
+
+  button.clear, button.equal {
+    width: 100%;
+  }
+}
+
+/* Scientific Buttons */
+.scientific-buttons {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* 5 columns */
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+button {
+  font-size: 18px; /* Smaller for scientific buttons */
+}
+
+button.sin, button.cos, button.tan, button.log, button.ln, button.sqrt, button.exp, button.pi, button.rad, button.deg, button.fact {
+  background-color: #3b5998; /* Stylish blue for scientific */
+  color: white;
+}
